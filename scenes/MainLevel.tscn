@@ -11,7 +11,7 @@ size = Vector2(138.75, 79)
 [node name="MainLevel" type="Node" unique_id=832108525]
 
 [node name="PlatformBlue" type="Node2D" parent="." unique_id=1028510209]
-position = Vector2(35, 565)
+position = Vector2(35, 475)
 script = ExtResource("3")
 
 [node name="StonePlatform" parent="PlatformBlue" unique_id=964098601 instance=ExtResource("1")]
@@ -20,7 +20,8 @@ script = ExtResource("3")
 position = Vector2(70, 0)
 
 [node name="BlueShip" parent="." unique_id=150247224 instance=ExtResource("2")]
-position = Vector2(72.7009, 421.901)
+position = Vector2(63, 397)
+mass = 303.739
 lock_rotation = true
 
 [node name="ObjectiveArea" type="Area2D" parent="." unique_id=779178061]

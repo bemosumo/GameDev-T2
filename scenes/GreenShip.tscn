@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://m0akvnolu6gt"]
+
+[ext_resource type="Script" uid="uid://uajdkac131gm" path="res://scenes/GreenShip.gd" id="1_xgtht"]
+[ext_resource type="Texture2D" uid="uid://3ruxfsvp87ub" path="res://assets/playerShip1_green.png" id="2_kitwn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xgtht"]
+size = Vector2(100, 79)
+
+[node name="GreenShip" type="RigidBody2D" unique_id=896077911]
+script = ExtResource("1_xgtht")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1216544166]
+texture = ExtResource("2_kitwn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1980457952]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_xgtht")

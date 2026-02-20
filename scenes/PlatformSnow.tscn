@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c3yaeoclxtmqa"]
+
+[ext_resource type="Script" uid="uid://b0fyhokp1cluf" path="res://scenes/PlatformSnow.gd" id="1_rrr48"]
+[ext_resource type="PackedScene" uid="uid://4dcae4gpc0p3" path="res://scenes/SnowPlatform.tscn" id="2_torxn"]
+
+[node name="PlatformSnow" type="Node2D" unique_id=523014515]
+script = ExtResource("1_rrr48")
+
+[node name="StaticBody2D3" parent="." unique_id=494907900 instance=ExtResource("2_torxn")]
+position = Vector2(81, 363)
+
+[node name="StaticBody2D" parent="StaticBody2D3" unique_id=145593616 instance=ExtResource("2_torxn")]
+position = Vector2(-120, -41)
+rotation = 1.5707964
